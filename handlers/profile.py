@@ -5,7 +5,7 @@ from telegram.ext import Application, CommandHandler, ContextTypes
 
 from config import START_PHOTO, OWNER_USERNAME, OWNER_NAME
 from logger import get_logger
-from database.db import get_user, is_premium, is_banned, is_admin
+from database.db import get_user, is_premium, is_banned, is_admin, update_user_identity
 from ui.buttons import profile_buttons, back_close_buttons
 from ui.emojis import PremiumEmoji as E
 from ui.emojis import ButtonEmoji as BE
