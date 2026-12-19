@@ -3,9 +3,10 @@
 from telegram import Update, LinkPreviewOptions, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-from config import START_PHOTO, OWNER_USERNAME, OWNER_NAME
+from config import START_PHOTO, OWNER_USERNAME, OWNER_NAME, OWNER_ID
 from logger import get_logger
-from database.db import get_user, is_premium, is_banned, is_admin, update_user_identity
+from datetime import datetime
+from database.db import get_user, is_premium, is_banned, is_admin, update_user_identity, get_user_credits
 from ui.buttons import profile_buttons, back_close_buttons
 from ui.emojis import PremiumEmoji as E
 from ui.emojis import ButtonEmoji as BE
