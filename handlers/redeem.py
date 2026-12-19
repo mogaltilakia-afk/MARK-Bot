@@ -92,7 +92,9 @@ Wait until it expires before redeeming another key.
         data = dict(data)
 
     if data.get("expires_at"):
-        expires_at = datetime.fromisoformat(data["expires_at"])
+        expires_at = data["expires_at"]
+        if isinstance(expires_at, str):
+            expires_at = datetime.fromisoformat(expires_at)
         if expires_at < datetime.now():
             await message.reply_text(
                 f"""
