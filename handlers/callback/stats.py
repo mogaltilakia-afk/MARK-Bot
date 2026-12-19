@@ -44,8 +44,5 @@ async def statistics_page(query):
 
 <a href='https://t.me/Fuckyoubitcxh'>⌬</a> <b>𝐃𝐞𝐯</b> ➠ <a href='https://t.me/{OWNER_USERNAME}'>{OWNER_NAME}</a>"""
 
-    await query.edit_message_caption(
-        caption=text,
-        parse_mode=ParseMode.HTML,
-        reply_markup=stats_buttons(),
-    )
+    from ui.pages import render_page
+    await render_page(query, text, stats_buttons())
