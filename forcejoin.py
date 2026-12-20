@@ -187,6 +187,12 @@ def get_force_join_buttons():
                 icon_custom_emoji_id=ButtonEmoji.CHECK,
             ),
         ],
+        [
+            InlineKeyboardButton(
+                text="Commands",
+                callback_data="page_commands",
+            ),
+        ],
     ])
 
 
